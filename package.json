@@ -44,7 +44,7 @@
     "pinets": ">=0.13.0"
   },
   "devDependencies": {
-    "@luxalgo/vela": "^0.11.0",
+    "@luxalgo/vela": "github:nexusbruno2001/Vela#nexusbruno2001-vela-progress-reporting",
     "@types/node": "^26.1.1",
     "esbuild": "^0.28.0",
     "eslint": "^9.0.0",
