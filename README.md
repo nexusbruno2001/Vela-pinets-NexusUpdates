@@ -302,7 +302,7 @@ the default.
 ## Development
 
 ```bash
-npm install
+npm ci               # install the versions in package-lock.json
 npm run playground   # vite playground on http://localhost:5192
 npm test             # vitest
 npm run build        # tsup → dist/
@@ -312,8 +312,15 @@ The playground is the Vela widget plus this package's `PineWorkerEngine` (HMR,
 engine sources from `src/`). An EMA is on from the first paint; the **Code**
 topbar entry runs arbitrary Pine through `chart.runIndicator`.
 
-Vela is consumed as `file:../Vela` (built dist): clone this repo next to
-[Vela](https://github.com/LuxAlgo/Vela) and build Vela first.
+This fork's playground uses a progress-enabled build of Vela from the
+`nexusbruno2001/Vela` GitHub fork. Installing requires Git, network access and
+enabled npm install scripts; `npm ci` builds the Vela dependency. If you have an
+older downloaded copy, download the latest `main` and run `npm ci` in that
+folder before starting the playground.
+
+The Vela dependency above is for development only. If another application uses
+this engine, it must also install a Vela version with the progress API to show
+the legend percentage. Published Vela 0.11.x does not include that API.
 
 ## License
 
